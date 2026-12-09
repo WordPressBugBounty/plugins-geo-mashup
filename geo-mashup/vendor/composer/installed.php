@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'cyberhobo/wordpress-geo-mashup',
-        'pretty_version' => '1.13.27',
-        'version' => '1.13.27.0',
-        'reference' => '3a29b312b250c448f9fffde891661707e96990a9',
+        'pretty_version' => '1.13.28',
+        'version' => '1.13.28.0',
+        'reference' => 'cd66d93e95edc3b3c7b5ca2936cd56d2530c18fc',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'cyberhobo/wordpress-geo-mashup' => array(
-            'pretty_version' => '1.13.27',
-            'version' => '1.13.27.0',
-            'reference' => '3a29b312b250c448f9fffde891661707e96990a9',
+            'pretty_version' => '1.13.28',
+            'version' => '1.13.28.0',
+            'reference' => 'cd66d93e95edc3b3c7b5ca2936cd56d2530c18fc',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
